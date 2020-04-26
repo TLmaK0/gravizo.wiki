@@ -1,6 +1,6 @@
 Welcome to the gravizo wiki!
 
-![github wiki test](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FTLmaK0%2Fgravizo%2Fwiki%2F_new)
+![github wiki test](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FTLmaK0%2Fgravizo%2Fwiki%2Fgithub-wiki-test)
 <details> 
 <summary></summary>
 custom_mark10
