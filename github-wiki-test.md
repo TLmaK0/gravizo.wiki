@@ -1,4 +1,4 @@
-Welcome to the gravizo wiki!
+github wiki test
 
 ![github wiki test](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FTLmaK0%2Fgravizo%2Fwiki%2Fgithub-wiki-test)
 <details> 
@@ -21,3 +21,5 @@ custom_mark10
   }
 custom_mark10
 </details>
+
+Nodes get created but edges/connectors are omitted.
